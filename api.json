@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/11/06/99191348af7606ed51e66a4f13a85d8e.jpg;md5;53e039fb19875d5cfec02a0910399ffd",
+  "spider": "./01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
   "wallpaper": "https://www.loliapi.com/acg/",
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "sites": [
@@ -12,18 +12,18 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+      "ext": "./lib/20260414181247-ae51abfbfe.txt"
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261106】🐮",
+      "name": "🐮【更新日期:20261219】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+      "ext": "./lib/20260414181247-ae51abfbfe.txt"
     },
     {
       "key": "Wexconfig",
@@ -140,15 +140,6 @@
       "changeable": 0
     },
     {
-      "key": "AiNewShanDian",
-      "name": "💓闪电┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewShanDianGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
       "key": "AiNewJuTou",
       "name": "💓剧透┃4K💓",
       "type": 3,
@@ -221,6 +212,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "WexAiDuBoKu",
       "name": "💥独播┃秒播💥",
       "type": 3,
@@ -266,6 +266,24 @@
       "changeable": 0
     },
     {
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "下饭",
       "name": "💥下饭┃秒播💥",
       "type": 3,
@@ -301,19 +319,6 @@
       "timeout": 120
     },
     {
-      "key": "AppV7 | 咸鱼",
-      "name": "💥咸鱼┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Xy",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
       "key": "AppV7 | 追剧达人",
       "name": "💥追剧┃秒播💥",
       "type": 3,
@@ -340,19 +345,6 @@
       "timeout": 120
     },
     {
-      "key": "AppV7 | 小柠檬",
-      "name": "💥柠檬┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Xnm",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
       "key": "AppV7 | 蒙太奇",
       "name": "💥太奇┃秒播💥",
       "type": 3,
@@ -361,32 +353,6 @@
       "changeable": 0,
       "ext": {
         "config": "AppV7Mtq",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
-      "key": "AppV7 | 零零七影视",
-      "name": "💥零七┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Llq",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
-      "key": "AppV7 | 小柿子",
-      "name": "💥柿子┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Xsz",
         "proxyImg": false
       },
       "timeout": 120
@@ -453,14 +419,6 @@
       "name": "🐳斗鱼┃直播🐳",
       "type": 3,
       "api": "csp_LiveAiDouYuGuard",
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "LiveAiBiLi",
-      "name": "🅱️哔哩┃直播🅱️",
-      "type": 3,
-      "api": "csp_LiveAiBiLiGuard",
       "searchable": 1,
       "changeable": 0
     },
@@ -864,7 +822,7 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt"
+        "json": "./lib/bili001.txt"
       }
     },
     {
@@ -881,7 +839,7 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/183E562_773_xiqu_20251130182006749newMediaImage.txt"
+        "json": "./lib/183E562_773_xiqu_20251130182006749newMediaImage.txt"
       }
     },
     {
@@ -898,7 +856,7 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkU9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3083f43a14e6b59f4bfe248478a3a8765b34bfdd/bilisong.txt"
+        "json": "./lib/bilisong.txt"
       }
     },
     {
@@ -914,7 +872,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt"
+        "json": "./lib/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt"
       }
     },
     {
@@ -930,7 +888,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt"
+        "json": "./lib/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt"
       }
     },
     {
@@ -946,7 +904,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt"
+        "json": "./lib/19B1839_773_chuzhong_20250828171521929newMediaImage.txt"
       }
     },
     {
@@ -962,7 +920,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt"
+        "json": "./lib/345A587_773_gaozhong_20250828171449997newMediaImage.txt"
       }
     },
     {
@@ -1190,7 +1148,7 @@
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "url": "./lib/iptv.m3u",
       "playerType": 2
     },
     {
